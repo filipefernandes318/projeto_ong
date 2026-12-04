@@ -221,6 +221,67 @@ img {
     font-size: 15px;
 }
 
+.interativa {
+    width: 80%;
+    margin: 30px auto 0;
+    padding: 30px;
+    background: var(--branco);
+    border-radius: 10px;
+    box-shadow: 5px 5px rgba(10, 10, 10, 0.10);
+}
+
+.interativa h2 { 
+    color: var(--verde); margin-bottom: 10px; 
+}
+
+.interativa > p { 
+    line-height: 1.5; 
+}
+
+.formulario { 
+    margin-top: 20px; 
+}
+
+.campos-linha { 
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; 
+}
+
+.formulario label { 
+    display: block; font-weight: bold; margin-bottom: 6px; 
+}
+
+.formulario input {
+    width: 100%; padding: 12px; border: 1px solid #777; border-radius: 6px; font: inherit; background: white;
+}
+
+.formulario input:focus, button:focus-visible { 
+    outline: 3px solid var(--amarelo); outline-offset: 2px; 
+}
+
+.formulario input.invalido { 
+    border: 2px solid #a22929; 
+}
+
+.erro { 
+    display: block; color: #a22929; font-size: 14px; margin-top: 4px; 
+}
+
+button { 
+    background: var(--verde); color: white; border: 0; border-radius: 6px; padding: 12px 20px; font: inherit; cursor: pointer; margin-top: 16px; 
+}
+
+button:hover { 
+    background: #345d4c; 
+}
+
+.mensagem { 
+    margin: 12px 0; line-height: 1.5; 
+}
+
+#mapa-ong { 
+    height: 350px; margin-top: 20px; border-radius: 8px; background: var(--areia); 
+}
+
 .contato {
     text-align: center;
     background-color: var(--amarelo);
@@ -351,6 +412,10 @@ footer{
     .container-doacoes > :last-child:nth-child(odd) {
         grid-column: 1 / -1;
     }
+
+    .interativa { 
+        width: 92%; 
+    }
 }
 
 @media (max-width: 600px) {
@@ -413,5 +478,17 @@ footer{
  
     .contato p {
         overflow-wrap: anywhere;
+    }
+
+    .interativa { 
+        padding: 20px 16px; 
+    } 
+    
+    .campos-linha { 
+        grid-template-columns: 1fr; 
+    } 
+    
+    #mapa-ong { 
+        height: 300px; 
     }
 }
